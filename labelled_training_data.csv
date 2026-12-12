@@ -1,0 +1,43 @@
+buggy_clean,fixed_clean,label
+"x = [1, 2, 3]
+print x","x = [1, 2, 3]
+print(x)",Print Syntax Error
+"list = [1, 2, 3, 4]
+for i in list
+    print(i)","lst = [1, 2, 3, 4]
+for i in lst:
+    print(i)",Built-in Name Shadowing
+"def factorial(n):
+    if n == 1
+        return 1
+    else:
+        return n * factorial(n-1)","def factorial(n):
+    if n == 1:
+        return 1
+    else:
+        return n * factorial(n-1)",Missing Colon
+"def foo()
+    print('Missing colon in function definition')","def foo():
+    print('Fixed missing colon in function definition')",Missing Colon
+"def greet(name):
+    print('Hello, ' + name)","def greet(name):
+    print('Hello, ' + name)",No Change / No Bug
+"if (a > b):
+    print('a is greater')
+else
+    print('b is greater')","if (a > b):
+    print('a is greater')
+else:
+    print('b is greater')",Missing Colon
+"while True
+    do_something()","while True:
+    do_something()",Missing Colon
+"def add(a, b)
+    return a + b","def add(a, b):
+    return a + b",Missing Colon
+"if x = 5:
+    print('x is 5')","if x == 5:
+    print('x is 5')",Assignment Used Instead of Comparison
+"for i in range(10):
+print(i)","for i in range(10):
+    print(i)",Indentation Error
